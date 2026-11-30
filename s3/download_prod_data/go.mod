@@ -3,7 +3,7 @@ module github.com/RedHatInsights/insights-results-aggregator-utils/s3/download_p
 go 1.26.0
 
 require (
-	github.com/RedHatInsights/insights-operator-utils v1.28.0
+	github.com/RedHatInsights/insights-operator-utils v1.29.0
 	github.com/aws/aws-sdk-go v1.55.8
 	github.com/rs/zerolog v1.35.1
 )
@@ -20,7 +20,6 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.20.13 // indirect
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.116.1 // indirect
 	github.com/aws/smithy-go v1.28.10 // indirect
-	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
